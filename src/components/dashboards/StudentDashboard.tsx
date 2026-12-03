@@ -104,7 +104,7 @@ export function StudentDashboard() {
   // Dynamic greeting by hour
   const currentHour = new Date().getHours();
   const greeting =
-    currentHour < 12 ? "Good morning 👋" : currentHour < 17 ? "Good afternoon 👋" : "Good evening 👋";
+    currentHour < 12 ? "Good morning" : currentHour < 17 ? "Good afternoon" : "Good evening";
   const greetingSubtext =
     currentHour < 12
       ? "A fresh morning for high-yield active recall. Good to see you starting strong."
